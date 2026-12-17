@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2D11E933C29010FB83148694 /* Pods_ADXSample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6828383E4F0CC80906389920 /* Pods_ADXSample.framework */; };
+		62BE7DA230D3712400579315 /* ADXLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = 62BE7DA130D3712400579315 /* ADXLibrary */; };
 		8096C8F3273BA2D900F4B424 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8096C8F2273BA2D900F4B424 /* AppDelegate.m */; };
 		8096C8F9273BA2D900F4B424 /* MainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8096C8F8273BA2D900F4B424 /* MainViewController.m */; };
 		8096C8FC273BA2D900F4B424 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8096C8FA273BA2D900F4B424 /* Main.storyboard */; };
@@ -24,7 +24,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		6828383E4F0CC80906389920 /* Pods_ADXSample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ADXSample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8096C8EE273BA2D900F4B424 /* ADXSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ADXSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8096C8F1273BA2D900F4B424 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		8096C8F2273BA2D900F4B424 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -48,8 +47,6 @@
 		8096C973273BAA0100F4B424 /* NativeAdView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NativeAdView.m; sourceTree = "<group>"; };
 		8096C975273BAA0100F4B424 /* NativeAdView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NativeAdView.h; sourceTree = "<group>"; };
 		8096C976273BAA0100F4B424 /* PrefixHeader.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrefixHeader.pch; sourceTree = "<group>"; };
-		8D4F5DDBD94D1512682CE1CF /* Pods-ADXSample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ADXSample.release.xcconfig"; path = "Target Support Files/Pods-ADXSample/Pods-ADXSample.release.xcconfig"; sourceTree = "<group>"; };
-		950969AE058D33CBF589737C /* Pods-ADXSample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ADXSample.debug.xcconfig"; path = "Target Support Files/Pods-ADXSample/Pods-ADXSample.debug.xcconfig"; sourceTree = "<group>"; };
 		CC80A4C727B3B2AA001C26D8 /* MRECViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MRECViewController.h; sourceTree = "<group>"; };
 		CC80A4C827B3B2AA001C26D8 /* MRECViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MRECViewController.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -59,7 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2D11E933C29010FB83148694 /* Pods_ADXSample.framework in Frameworks */,
+				62BE7DA230D3712400579315 /* ADXLibrary in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -124,8 +121,6 @@
 			children = (
 				8096C8F0273BA2D900F4B424 /* ADXSample */,
 				8096C8EF273BA2D900F4B424 /* Products */,
-				8096C90A273BA30600F4B424 /* Frameworks */,
-				903C04F8EBF8353C8AE8DE61 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -154,14 +149,6 @@
 			path = ADXSample;
 			sourceTree = "<group>";
 		};
-		8096C90A273BA30600F4B424 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				6828383E4F0CC80906389920 /* Pods_ADXSample.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		8096C972273BAA0100F4B424 /* NativeAdView */ = {
 			isa = PBXGroup;
 			children = (
@@ -171,15 +158,6 @@
 			path = NativeAdView;
 			sourceTree = "<group>";
 		};
-		903C04F8EBF8353C8AE8DE61 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				950969AE058D33CBF589737C /* Pods-ADXSample.debug.xcconfig */,
-				8D4F5DDBD94D1512682CE1CF /* Pods-ADXSample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -187,18 +165,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8096C907273BA2D900F4B424 /* Build configuration list for PBXNativeTarget "ADXSample" */;
 			buildPhases = (
-				432B9B57E01E14C6044A3F0C /* [CP] Check Pods Manifest.lock */,
 				8096C8EA273BA2D900F4B424 /* Sources */,
 				8096C8EB273BA2D900F4B424 /* Frameworks */,
 				8096C8EC273BA2D900F4B424 /* Resources */,
-				55543277FEB53E95704B3E48 /* [CP] Embed Pods Frameworks */,
-				F86CCA8AF720C125D5660526 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = ADXSample;
+			packageProductDependencies = (
+				62BE7DA130D3712400579315 /* ADXLibrary */,
+			);
 			productName = ADXExample;
 			productReference = 8096C8EE273BA2D900F4B424 /* ADXSample.app */;
 			productType = "com.apple.product-type.application";
@@ -227,6 +205,9 @@
 				Base,
 			);
 			mainGroup = 8096C8E5273BA2D900F4B424;
+			packageReferences = (
+				62BE7DA030D3712400579315 /* XCRemoteSwiftPackageReference "AdxLibrary_iOS_Release" */,
+			);
 			productRefGroup = 8096C8EF273BA2D900F4B424 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -248,65 +229,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		432B9B57E01E14C6044A3F0C /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ADXSample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		55543277FEB53E95704B3E48 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F86CCA8AF720C125D5660526 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ADXSample/Pods-ADXSample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		8096C8EA273BA2D900F4B424 /* Sources */ = {
@@ -462,7 +384,6 @@
 		};
 		8096C908273BA2D900F4B424 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 950969AE058D33CBF589737C /* Pods-ADXSample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -484,6 +405,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.adxcorp.adxdev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -493,7 +415,6 @@
 		};
 		8096C909273BA2D900F4B424 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8D4F5DDBD94D1512682CE1CF /* Pods-ADXSample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -515,6 +436,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.adxcorp.adxdev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -544,6 +466,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		62BE7DA030D3712400579315 /* XCRemoteSwiftPackageReference "AdxLibrary_iOS_Release" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adxcorp/AdxLibrary_iOS_Release.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		62BE7DA130D3712400579315 /* ADXLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 62BE7DA030D3712400579315 /* XCRemoteSwiftPackageReference "AdxLibrary_iOS_Release" */;
+			productName = ADXLibrary;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8096C8E6273BA2D900F4B424 /* Project object */;
 }
