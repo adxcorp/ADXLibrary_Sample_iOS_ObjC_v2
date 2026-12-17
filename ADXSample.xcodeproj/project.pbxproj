@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		62BE7DA230D3712400579315 /* ADXLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = 62BE7DA130D3712400579315 /* ADXLibrary */; };
+		62BE7DA530D3712400579315 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 62BE7DA430D3712400579315 /* SceneDelegate.m */; };
 		8096C8F3273BA2D900F4B424 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8096C8F2273BA2D900F4B424 /* AppDelegate.m */; };
 		8096C8F9273BA2D900F4B424 /* MainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8096C8F8273BA2D900F4B424 /* MainViewController.m */; };
 		8096C8FC273BA2D900F4B424 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8096C8FA273BA2D900F4B424 /* Main.storyboard */; };
@@ -24,6 +25,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		62BE7DA330D3712400579315 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		62BE7DA430D3712400579315 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 		8096C8EE273BA2D900F4B424 /* ADXSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ADXSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8096C8F1273BA2D900F4B424 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		8096C8F2273BA2D900F4B424 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -141,6 +144,8 @@
 				802462B0279F88B9005A1DB4 /* Rewarded */,
 				8096C8F1273BA2D900F4B424 /* AppDelegate.h */,
 				8096C8F2273BA2D900F4B424 /* AppDelegate.m */,
+				62BE7DA330D3712400579315 /* SceneDelegate.h */,
+				62BE7DA430D3712400579315 /* SceneDelegate.m */,
 				8096C8F7273BA2D900F4B424 /* MainViewController.h */,
 				8096C8F8273BA2D900F4B424 /* MainViewController.m */,
 				8096C8FA273BA2D900F4B424 /* Main.storyboard */,
@@ -241,6 +246,7 @@
 				CC80A4C927B3B2AA001C26D8 /* MRECViewController.m in Sources */,
 				8096C97C273BAA0100F4B424 /* RewardedViewController.m in Sources */,
 				8096C8F3273BA2D900F4B424 /* AppDelegate.m in Sources */,
+				62BE7DA530D3712400579315 /* SceneDelegate.m in Sources */,
 				8096C904273BA2D900F4B424 /* main.m in Sources */,
 				8096C97D273BAA0100F4B424 /* NativeViewController.m in Sources */,
 				8096C977273BAA0100F4B424 /* InterstitialViewController.m in Sources */,
